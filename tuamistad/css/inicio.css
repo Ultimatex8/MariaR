@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden; /* Crítico para evitar el scroll */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#starry-sky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Detrás de todo */
+    background-color: #000;
+}
+
+#digital-clock {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    color: #fff;
+    font-family: 'Lucida Console', 'Courier New', monospace;
+    font-size: 1.5em;
+    text-shadow: 0 0 5px #fff, 0 0 10px #e60073;
+}
+
+.center-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centrado Vertical */
+    align-items: center;   /* Centrado Horizontal */
+    width: 100%;
+    height: 100vh; /* Usar la altura total de la ventana */
+    text-align: center;
+    color: white;
+    padding: 20px; /* Espacio interno para evitar desbordes */
+}
+
+#special-image {
+    max-width: 180px;
+    max-height: 180px;
+    width: auto;
+    height: auto;
+    border-radius: 20px;
+    object-fit: contain;
+    border: 3px solid white;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.7);
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+#special-image:hover {
+    box-shadow: 0 0 35px rgba(255, 255, 255, 1), 0 0 45px #e60073;
+    transform: scale(1.05);
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive; /* Fuente elegante */
+    font-size: 4.5em; /* Tamaño para desktops */
+    line-height: 1.4; /* Espacio entre líneas */
+    font-weight: normal; /* Las fuentes cursivas a menudo se ven mejor sin negrita */
+    text-shadow: 0 0 8px #fff, 0 0 15px #fff, 0 0 25px #e60073, 0 0 35px #e60073;
+    margin: 0 0 20px 0;
+    max-width: 95%;
+}
+
+.enter-button {
+    margin-top: 30px;
+    padding: 15px 30px;
+    font-size: 1.5em;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 2px solid white;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+}
+
+.enter-button:hover {
+    background-color: #e685b5; /* Rosa pastel */
+    color: #fff;
+    border-color: #e685b5;
+    box-shadow: 0 0 25px rgba(230, 133, 181, 0.8);
+    transform: scale(1.05);
+}
+
+/* --- Responsive Design --- */
+
+/* Para Tablets */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 3em;
+    }
+}
+
+/* Para Celulares */
+@media (max-width: 480px) {
+    #digital-clock {
+        font-size: 1.2em;
+        top: 15px;
+        right: 15px;
+    }
+
+    h1 {
+        font-size: 2.2em;
+        line-height: 1.3;
+    }
+
+    .enter-button {
+        font-size: 1.2em;
+        padding: 12px 25px;
+    }
+}
